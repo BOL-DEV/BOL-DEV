@@ -1,22 +1,13 @@
 <h1 align="center">Hi 👋, I'm Abdulakeem Habeeb Bolaji (BOL)</h1>
 
 <p align="center">
-  <b>Fullstack Engineer • Product Builder • Building for Impact</b>
+  <b>Software Engineer • Product Builder • Building for Impact</b>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=20&duration=4000&color=36BCF7&center=true&vCenter=true&width=550&lines=Fullstack+Engineer;Building+products+from+idea+to+production;Next.js+%7C+TypeScript+%7C+Node.js;Learning.+Building.+Understanding." />
+  <img src="https://readme-typing-svg.herokuapp.com?size=20&duration=4000&color=36BCF7&center=true&vCenter=true&width=550&lines=Software+Engineer;Building+products+from+idea+to+production;Next.js+%7C+TypeScript+%7C+Node.js;Learning.+Building.+Understanding." />
 </p>
 
-🚀 About Me
-
-I’m a fullstack engineer who enjoys turning ideas into products people can actually use.
-
-I work across the stack — from crafting clean, responsive interfaces to designing APIs, databases, authentication, payments, and the systems behind them.
-
-Currently focused on Next.js, TypeScript, Node.js, and modern web architecture, while continuously deepening my understanding of software engineering and computer science.
-
-I’m not interested in just writing code. I want to understand how things work, build better systems, and create technology that solves meaningful problems.
 
 ## ⚙️ Tech Stack
 
@@ -59,7 +50,7 @@ I’m not interested in just writing code. I want to understand how things work,
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=BOL-DEV&show_icons=true&theme=radical" />
 
-<img width="49%" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BOL-DEV&layout=compact&theme=radical&langs_count=8" />
+<img width="49%" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BOL-DEV&layout=compact&theme=radical&langs_count=10" />
 
 <br/>
 
@@ -67,6 +58,4 @@ I’m not interested in just writing code. I want to understand how things work,
 
 </div>
 
-<p align="center">
-  ⚡ Building. Learning. Scaling.
-</p>
+
