@@ -53,7 +53,7 @@
 <img
   width="49%"
   height="170"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=BOL-DEV&layout=compact&theme=radical&langs_count=8"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=BOL-DEV&layout=compact&theme=radical&langs_count=8&hide_border=true"
   alt="Top Languages"
 />
 
