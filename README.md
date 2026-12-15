@@ -51,9 +51,9 @@
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=BOL-DEV&show_icons=true&theme=radical" />
 
 <img
-  width="49%"
+  width="45%"
   height="170"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=BOL-DEV&layout=compact&theme=radical&langs_count=8&hide_border=true"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=BOL-DEV&layout=compact&theme=radical&langs_count=8"
   alt="Top Languages"
 />
 
